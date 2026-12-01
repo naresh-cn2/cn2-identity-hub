@@ -463,13 +463,16 @@ export interface FormalEducationRecord {
   institution: string;
   status: "CURRENTLY PURSUING" | "COMPLETED";
   standing: string;
+  rollNumber?: string;
+  score?: string;
+  verificationUrl?: string;
+  verificationLabel?: string;
   note: string;
 }
 
 /**
  * Formal academic education.
- * Recorded strictly from verified academic status — no invented graduation year,
- * percentage, CGPA, or degree completion.
+ * Recorded strictly from verified academic records and issued marks memos.
  */
 export const formalEducation: FormalEducationRecord[] = [
   {
@@ -479,6 +482,42 @@ export const formalEducation: FormalEducationRecord[] = [
     status: "CURRENTLY PURSUING",
     standing: "Specialized in AI, Automation, Multitasking & Finance / Quant",
     note: "Pursuing an undergraduate B.Com (Computers) degree alongside my engineering work, with a focus on AI, automation, multitasking, and financial/quantitative systems.",
+  },
+  {
+    id: "tsbie-intermediate",
+    degree: "Intermediate (10+2) — Second Year (General)",
+    institution: "Telangana State Board of Intermediate Education (TGBIE), Hyderabad",
+    status: "COMPLETED",
+    standing: "March 2024 · BiPC · English Medium",
+    rollNumber: "2445217862",
+    score: "B Grade · 740 / 1000",
+    verificationUrl: "https://tgbie.cgg.gov.in",
+    verificationLabel: "VERIFY INTER MEMO ON TGBIE PORTAL ↗",
+    note: "Completed the Intermediate Public Examination (March 2024). Use Roll / Regd. No. 2445217862 on the official Telangana State Board of Intermediate Education portal to view or verify the marks memo.",
+  },
+  {
+    id: "bse-ssc-vocational",
+    degree: "S.S.C. Vocational Course — IT / ITeS",
+    institution: "Board of Secondary Education, Telangana State · TS Model School, Sirikonda",
+    status: "COMPLETED",
+    standing: "May 2022 · First Division",
+    rollNumber: "2205502127",
+    score: "75 / 100",
+    verificationUrl: "https://bse.telangana.gov.in",
+    verificationLabel: "VERIFY ON BSE TELANGANA PORTAL ↗",
+    note: "Completed the S.S.C. Vocational Course in Information Technology & ITeS (May 2022). Use Roll No. 2205502127 on the official Board of Secondary Education, Telangana portal.",
+  },
+  {
+    id: "bse-ssc-regular",
+    degree: "Secondary School Certificate (SSC — Regular)",
+    institution: "Board of Secondary Education, Telangana State · TS Model School, Sirikonda",
+    status: "COMPLETED",
+    standing: "May 2022 · English Medium",
+    rollNumber: "2205112157",
+    score: "CGPA 8.7",
+    verificationUrl: "https://bse.telangana.gov.in",
+    verificationLabel: "VIEW / VERIFY SSC MEMO ONLINE ↗",
+    note: "Completed the Secondary School Certificate Examination (May 2022) with 8.7 CGPA. Tap the official portal link with Roll No. 2205112157 to view or verify the SSC memo online.",
   },
 ];
 

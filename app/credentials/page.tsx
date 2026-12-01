@@ -121,7 +121,7 @@ export default function CredentialsPage() {
                 <span className="text-signal">/</span> CONTINUOUS LEARNING
               </p>
               <p className="label-mono text-faint">
-                {formalEducation.length} DEGREE · {credentials.length} CERTIFICATES · {studyTracks.length} STUDY TRACKS
+                {formalEducation.length} ACADEMICS · {credentials.length} CERTIFICATES · {studyTracks.length} STUDY TRACKS
               </p>
             </div>
           </Reveal>
@@ -166,25 +166,54 @@ export default function CredentialsPage() {
           </Reveal>
 
           <Reveal delay={100}>
-            <div className="mt-8 grid gap-6">
+            <div className="mt-8 grid gap-6 md:grid-cols-2">
               {formalEducation.map((edu) => (
                 <div
                   key={edu.id}
-                  className="border border-line-strong bg-surface/60 p-6 sm:p-8"
+                  className="flex flex-col border border-line-strong bg-surface/60 p-6 sm:p-8"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <span className="label-mono border border-research/60 px-3 py-1 text-[11px] text-research">
-                      {edu.status} · {edu.standing.toUpperCase()}
+                      {edu.status}
                     </span>
-                    <span className="label-mono text-faint">UNDERGRADUATE DEGREE</span>
+                    <span className="label-mono text-faint">{edu.standing.toUpperCase()}</span>
                   </div>
                   <h3 className="mt-4 text-xl font-semibold text-foreground sm:text-2xl">
                     {edu.degree}
                   </h3>
                   <p className="mt-1 text-base text-muted">{edu.institution}</p>
-                  <p className="mt-4 max-w-3xl text-sm leading-relaxed text-faint">
+
+                  {(edu.rollNumber || edu.score) ? (
+                    <div className="mt-4 flex flex-wrap gap-3">
+                      {edu.rollNumber ? (
+                        <span className="label-mono border border-line px-3 py-1 text-xs text-foreground">
+                          ROLL NO: {edu.rollNumber}
+                        </span>
+                      ) : null}
+                      {edu.score ? (
+                        <span className="label-mono border border-line px-3 py-1 text-xs text-signal">
+                          {edu.score.toUpperCase()}
+                        </span>
+                      ) : null}
+                    </div>
+                  ) : null}
+
+                  <p className="mt-4 text-sm leading-relaxed text-faint">
                     {edu.note}
                   </p>
+
+                  {edu.verificationUrl ? (
+                    <div className="mt-auto pt-5">
+                      <a
+                        href={edu.verificationUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="label-mono inline-flex items-center gap-2 border border-signal/70 px-4 py-2 text-xs text-signal transition-colors hover:bg-signal hover:text-white"
+                      >
+                        {edu.verificationLabel ?? "VERIFY ONLINE ↗"}
+                      </a>
+                    </div>
+                  ) : null}
                 </div>
               ))}
             </div>

@@ -317,6 +317,26 @@ export const UNIVERSAL_RESUME = {
       status: "Currently pursuing — Specialized in AI, Automation, Multitasking & Finance / Quant",
       note: "Pursuing an undergraduate B.Com (Computers) degree alongside my applied engineering work, systems builds, and verified technical credentials.",
     },
+    schooling: [
+      {
+        title: "Intermediate (10+2) — BiPC (March 2024)",
+        board: "Telangana State Board of Intermediate Education (TGBIE)",
+        detail: "B Grade · 740 / 1000 · Roll No: 2445217862",
+        href: "https://tgbie.cgg.gov.in",
+      },
+      {
+        title: "S.S.C. Vocational Course — IT / ITeS (May 2022)",
+        board: "Board of Secondary Education, Telangana",
+        detail: "First Division · 75 / 100 · Roll No: 2205502127",
+        href: "https://bse.telangana.gov.in",
+      },
+      {
+        title: "Secondary School Certificate — SSC (May 2022)",
+        board: "Board of Secondary Education, Telangana",
+        detail: "CGPA 8.7 · Roll No: 2205112157",
+        href: "https://bse.telangana.gov.in",
+      },
+    ],
     credentialIds: [
       "cs50ai-artificial-intelligence",
       "cs50x-introduction-to-computer-science",

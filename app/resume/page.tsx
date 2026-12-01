@@ -200,6 +200,29 @@ export default function ResumePage() {
               <p className="resume-note">{education.formal.note}</p>
             </div>
 
+            {education.schooling.length > 0 ? (
+              <div className="resume-cred-grid" style={{ marginBottom: 12 }}>
+                {education.schooling.map((item) => (
+                  <div className="resume-cred" key={item.title}>
+                    <div className="resume-cred-top">
+                      <strong>{item.title}</strong>
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="resume-cred-state"
+                      >
+                        MEMO ↗
+                      </a>
+                    </div>
+                    <div className="resume-cred-sub">
+                      {item.board} · {item.detail}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : null}
+
             <div className="resume-cred-grid">
               {verifiedCredentials.map((cert) => (
                 <div className="resume-cred" key={cert.id}>
