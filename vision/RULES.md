@@ -67,3 +67,19 @@ For every substantial new feature, maintain a concise record in the feature's sp
 - **Reused or adapted components**
 - **Custom code required**
 - **Verification results**
+
+---
+
+## Rule 2: Professional Owner Voice (No AI-Builder or Auditor Meta-Commentary)
+
+**All user-facing copy on CN2.DEV must read as the owner (Bukya Naresh / CN2) speaking directly and professionally to clients, hirers, engineers, and collaborators.**
+
+### Prohibited Copy Patterns
+Never render text on the website that sounds like an AI builder, QA auditor, or third-party narrator commenting on the owner or the codebase:
+- **No defensive non-claim announcements:** Never write `"no CGPA is claimed"`, `"no graduation year claimed"`, `"NO INVENTED SCORES OR DATES"`, `"none will be invented"`, `"nothing is claimed here"`, or `"the owner didn't provide..."`. If a field is unavailable or not applicable, simply **omit it cleanly** without announcing its absence.
+- **No repository/codebase meta-commentary:** Never write `"in this repository"`, `"the repository's own..."`, `"on this site"`, `"verified against the source"`, or `"implemented 3D graphs"` in user-facing copy.
+- **No third-person auditor framing:** Never write about `"the owner"` or `"the author"` in UI copy.
+
+### Required Standard
+- Write in clear, confident, natural first-person (`"I"`, `"my"`) or direct product/engineering prose appropriate for a professional portfolio.
+- Keep provenance labels natural and concise (e.g., `"Simulated backtest"`, `"Currently pursuing"`, `"Independent engineering practice"`).

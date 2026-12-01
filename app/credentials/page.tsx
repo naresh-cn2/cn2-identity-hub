@@ -161,7 +161,7 @@ export default function CredentialsPage() {
                   ACADEMIC RECORD
                 </h2>
               </div>
-              <p className="label-mono text-faint">VERIFIED STATUS · NO INVENTED SCORES OR DATES</p>
+              <p className="label-mono text-faint">UNDERGRADUATE DEGREE · IN PROGRESS</p>
             </div>
           </Reveal>
 

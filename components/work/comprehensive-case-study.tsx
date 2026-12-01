@@ -355,8 +355,7 @@ export default function ComprehensiveCaseStudy({ item }: Props) {
                 </ul>
               ) : (
                 <p className="mt-4 text-sm leading-relaxed text-muted">
-                  No findings have been published for this build yet. Nothing is claimed here until there
-                  is an artifact behind it.
+                  Benchmarks and findings will be published here once the verification suite is released.
                 </p>
               )}
             </div>

@@ -75,9 +75,8 @@ export default function ArticlesPage() {
           </Reveal>
           <Reveal delay={200}>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-              Engineering notes written from work I&apos;ve already done — not think-pieces. Each one
-              draws on a system that exists in this repository, and each one says where its argument
-              stops.
+              Engineering notes written from work I&apos;ve already built — not think-pieces. Each note
+              draws on a working system and states clearly where its argument stops.
             </p>
           </Reveal>
           <Reveal delay={280}>

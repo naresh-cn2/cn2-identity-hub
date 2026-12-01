@@ -149,7 +149,7 @@ export function CvEngineeringExperience() {
       visual={<SkylineVisual />}
     >
       <div className="cv-statement" style={{ marginBottom: 26 }}>
-        Independent engineering work — personal projects and open research, not salaried employment.
+        Independent engineering practice — original software systems, quantitative research, and open-source builds.
       </div>
       <hr className="cv-rule" style={{ margin: "0 0 24px" }} />
 

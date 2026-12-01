@@ -315,7 +315,7 @@ export const UNIVERSAL_RESUME = {
       degree: "Bachelor of Commerce (B.Com Computers)",
       institution: "Dr. B.R. Ambedkar Open University (BRAOU), Hyderabad",
       status: "Currently pursuing — Specialized in AI, Automation, Multitasking & Finance / Quant",
-      note: "Undergraduate B.Com (Computers) degree currently in progress (no graduation year or score claimed). Applied engineering capabilities are further established through verified projects, test suites, and technical credentials.",
+      note: "Pursuing an undergraduate B.Com (Computers) degree alongside my applied engineering work, systems builds, and verified technical credentials.",
     },
     credentialIds: [
       "cs50ai-artificial-intelligence",

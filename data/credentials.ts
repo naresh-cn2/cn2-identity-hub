@@ -478,7 +478,7 @@ export const formalEducation: FormalEducationRecord[] = [
     institution: "Dr. B.R. Ambedkar Open University (BRAOU), Hyderabad",
     status: "CURRENTLY PURSUING",
     standing: "Specialized in AI, Automation, Multitasking & Finance / Quant",
-    note: "Undergraduate commerce & computer applications degree currently in progress, focused on AI, automation, multitasking, and finance/quantitative systems. No graduation year, percentage, or CGPA is claimed.",
+    note: "Pursuing an undergraduate B.Com (Computers) degree alongside my engineering work, with a focus on AI, automation, multitasking, and financial/quantitative systems.",
   },
 ];
 

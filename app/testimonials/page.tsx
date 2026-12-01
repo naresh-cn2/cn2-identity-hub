@@ -186,10 +186,9 @@ export default function TestimonialsPage() {
                                 <p className='label-mono text-faint'>AWAITING THE FIRST PUBLISHED REVIEW</p>
                                 <p className='display mt-6 text-2xl md:text-4xl'>THIS SPACE EARNS ITS CONTENT.</p>
                                 <p className='mt-6 max-w-2xl text-base leading-relaxed text-muted'>
-                                    No testimonial has been published yet — and none will be invented.
-                                    This page fills only with real feedback from people who have genuinely
-                                    worked with me or used the work, published with their permission and
-                                    carrying their own rating.
+                                    No client or collaborator reviews have been published here yet.
+                                    Reviews from engagements, projects, and collaborations will appear
+                                    here with the writer&apos;s permission and rating.
                                 </p>
                                 <a
                                     href='#share'
