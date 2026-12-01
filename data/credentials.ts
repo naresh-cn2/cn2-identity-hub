@@ -474,11 +474,11 @@ export interface FormalEducationRecord {
 export const formalEducation: FormalEducationRecord[] = [
   {
     id: "braou-bcom",
-    degree: "Bachelor of Commerce (B.Com)",
+    degree: "Bachelor of Commerce (B.Com Computers)",
     institution: "Dr. B.R. Ambedkar Open University (BRAOU), Hyderabad",
     status: "CURRENTLY PURSUING",
-    standing: "Semester III / Second Year",
-    note: "Undergraduate commerce degree currently in progress. Technical capabilities are established separately through verified engineering systems, test suites, and technical credentials — not claimed as a technical degree.",
+    standing: "Specialized in AI, Automation, Multitasking & Finance / Quant",
+    note: "Undergraduate commerce & computer applications degree currently in progress, focused on AI, automation, multitasking, and finance/quantitative systems. No graduation year, percentage, or CGPA is claimed.",
   },
 ];
 

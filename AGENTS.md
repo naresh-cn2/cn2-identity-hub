@@ -7,3 +7,8 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+
+## CN2.DEV Engineering Rules
+
+Before implementing any new feature, page, component, or subsystem in this repository, read and follow the **Open-Source-First Engineering** rule in [`vision/RULES.md`](vision/RULES.md) and check [`vision/goal/roadmap.md`](vision/goal/roadmap.md).

@@ -43,7 +43,7 @@ Before writing code for any page, component, or subsystem in this roadmap, follo
 - `/works/personal-builds` — Independent personal systems
 
 ### v1.2 / v1.2.1 — Evidence Layer (`Deployed` · `Verified`)
-- `/credentials` — Formal education (`B.Com — BRAOU, Semester III`), 10 verified certificates (issuer links & certificate documents), and 6 self-directed study tracks
+- `/credentials` — Formal education (`B.Com Computers — BRAOU, specialized in AI, Automation, Multitasking & Finance / Quant`), 10 verified certificates (issuer links & certificate documents), and 6 self-directed study tracks
 - `/works/context-engineering-labs` — Six agent-stack implementations (`72/72` `pytest` tests reproduced)
 - `/works/cs50-ai` — Harvard CS50AI canonical case study (`12/12` verified projects)
 - `/case-studies/*` — Technical proof and architecture breakdowns for flagship builds
